@@ -228,7 +228,7 @@ const ProjectsSection = () => {
         </motion.div>
 
         <div className="text-center mt-12">
-          <a href="/FrontendDeveloper-Martina-Romany.pdf" target="_blank" rel="noopener noreferrer">
+          <a href="/MartinaRomany.Frontend_Developer.pdf" target="_blank" rel="noopener noreferrer">
             <Button
               variant="outline"
               className="border-primary text-primary hover:bg-primary/10 font-semibold px-6 py-3 rounded-full"

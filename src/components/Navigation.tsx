@@ -99,7 +99,7 @@ const Navigation = () => {
               </Button>
 
               {/* Resume Button */}
-              <a href="/FrontendDeveloper-Martina-Romany.pdf" target="_blank" rel="noopener noreferrer">
+              <a href="/MartinaRomany.Frontend_Developer.pdf" target="_blank" rel="noopener noreferrer">
                 <Button
                   variant="outline"
                   className="border-primary text-primary hover:bg-primary hover:text-primary-foreground font-semibold px-6"
@@ -172,7 +172,7 @@ const Navigation = () => {
                   transition={{ delay: 0.5 }}
                   className="pt-4"
                 >
-                  <a href="/FrontendDeveloper-Martina-Romany.pdf" target="_blank" rel="noopener noreferrer">
+                  <a href="/MartinaRomany.Frontend_Developer.pdf" target="_blank" rel="noopener noreferrer">
                     <Button
                       variant="outline"
                       size="lg"
